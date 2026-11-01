@@ -638,6 +638,133 @@
     }
 
   </style>
+
+  <style id="bh-minimalist-hero-css">
+    /* Minimalist Design System & Hero Standardization */
+    .glow, .glow-1, .glow-2, .glow-bg, .ambient-glow {
+      display: none !important;
+    }
+    body {
+      height: auto !important;
+      min-height: 100vh !important;
+      overflow-y: auto !important;
+    }
+    .main-grid, .main-layout {
+      min-height: 680px !important;
+    }
+    header.bh-minimal-topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0.85rem 2rem;
+      border-bottom: 1px solid var(--color-border, var(--border, #262626));
+      background: var(--color-bg-primary, var(--bg, #0a0a0a));
+      font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.78rem;
+    }
+    header.bh-minimal-topbar a {
+      color: var(--color-text-secondary, #a1a1aa);
+      text-decoration: none;
+    }
+    header.bh-minimal-topbar a:hover {
+      color: var(--color-text-primary, #fafafa);
+    }
+    section.hero.bh-minimal-hero {
+      display: block !important;
+      grid-template-columns: 1fr !important;
+      padding: 2.75rem 2rem 2.25rem !important;
+      border-bottom: 1px solid var(--color-border, var(--border, var(--border-grid, #262626))) !important;
+      background: transparent !important;
+      text-align: left !important;
+      max-width: 1280px;
+      margin: 0 auto;
+      width: 100%;
+      box-sizing: border-box;
+    }
+    .bh-minimal-hero .bh-hero-inner {
+      max-width: 820px;
+      margin: 0;
+    }
+    .bh-minimal-hero .bh-hero-eyebrow {
+      display: inline-block;
+      font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--color-accent-cyan, var(--accent, #06b6d4));
+      margin-bottom: 0.75rem;
+    }
+    .bh-minimal-hero h1 {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif !important;
+      font-size: clamp(1.65rem, 3vw, 2.35rem) !important;
+      font-weight: 700 !important;
+      letter-spacing: -0.025em !important;
+      line-height: 1.2 !important;
+      color: var(--color-text-primary, var(--text, var(--text-primary, #fafafa))) !important;
+      margin: 0 0 0.85rem 0 !important;
+      background: none !important;
+      -webkit-text-fill-color: currentColor !important;
+    }
+    .bh-minimal-hero p.hero-lead {
+      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif !important;
+      font-size: 1.04rem !important;
+      font-weight: 400 !important;
+      line-height: 1.65 !important;
+      color: var(--color-text-secondary, var(--muted, var(--text-secondary, #a1a1aa))) !important;
+      margin: 0 0 1.35rem 0 !important;
+      max-width: 72ch !important;
+    }
+    .bh-minimal-hero .bh-hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.75rem;
+    }
+    .bh-minimal-hero .bh-cli-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.75rem;
+      padding: 0.45rem 0.65rem 0.45rem 0.85rem;
+      background: var(--color-bg-surface, var(--surface, #121212));
+      border: 1px solid var(--color-border, var(--border, #262626));
+      font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.8rem;
+      color: var(--color-text-primary, #e4e4e7);
+    }
+    .bh-minimal-hero .bh-cli-pill code {
+      font-family: inherit;
+      color: inherit;
+      background: transparent;
+      padding: 0;
+    }
+    .bh-minimal-hero .bh-copy-btn,
+    .bh-minimal-hero .bh-github-btn {
+      font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.74rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      padding: 0.35rem 0.7rem;
+      border: 1px solid var(--color-border, var(--border, #2e2e32));
+      background: transparent;
+      color: var(--color-text-primary, #fafafa);
+      cursor: pointer;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      transition: border-color 0.15s ease, background 0.15s ease;
+    }
+    .bh-minimal-hero .bh-github-btn {
+      padding: 0.55rem 0.95rem;
+    }
+    .bh-minimal-hero .bh-copy-btn:hover,
+    .bh-minimal-hero .bh-github-btn:hover {
+      border-color: var(--color-accent-cyan, var(--accent, #06b6d4));
+      color: var(--color-accent-cyan, var(--accent, #06b6d4));
+    }
+  </style>
 </head>
 <body class="bg-slate-950 text-slate-100 min-h-screen">
   <!-- =============================================================
@@ -748,29 +875,22 @@
     </div>
   </div>
   <!-- Header -->
-  <header class="border-b border-slate-800 bg-slate-900/60 backdrop-blur sticky top-0 z-50">
-    <div class="max-w-7xl mx-auto px-4 py-3 flex items-center justify-between">
-      <div class="flex items-center gap-3">
-        <span class="text-2xl">🔊</span>
-        <div>
-          <h1 class="font-bold text-lg text-white leading-tight">sfxr-rs</h1>
-          <p class="text-xs text-slate-400">Pure Rust Procedural 8-bit/16-bit SFX Synthesizer & WAV Serializer</p>
+      <section class="hero bh-minimal-hero" id="overview">
+      <div class="bh-hero-inner">
+        <span class="bh-hero-eyebrow">RUST · PROCEDURAL AUDIO SYNTHESIS</span>
+        <h1>sfxr-rs — Procedural 8-Bit &amp; 16-Bit Retro Sound Effect Synthesizer in Pure Rust</h1>
+        <p class="hero-lead">sfxr-rs is a zero-dependency Rust port of DrPetter&#x27;s classic sfxr synthesizer for generating retro game sound effects on the fly. It synthesizes square, sawtooth, sine, and noise waveforms with pitch slides, vibrato, arpeggios, and resonant low-pass/high-pass filters directly to PCM buffers or WAV files.</p>
+        <div class="bh-hero-actions">
+          <div class="bh-cli-pill">
+            <code id="install-command-text">$ cargo add sfxr-rs</code>
+            <button type="button" class="bh-copy-btn" id="copyBtn" data-copy="cargo add sfxr-rs" onclick="navigator.clipboard.writeText('cargo add sfxr-rs');this.textContent='Copied';setTimeout(()=>this.textContent='Copy',1500);">Copy</button>
+          </div>
+          <a href="https://github.com/bhubbard/sfxr-rs" class="bh-github-btn" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+          <button id="btn-export-wav" type="button" class="bh-copy-btn">Export WAV</button>
+          <button id="btn-copy-rust" type="button" class="bh-copy-btn">Copy Rust Code</button>
         </div>
       </div>
-      <div class="flex items-center gap-3">
-        <button id="btn-export-wav" class="px-3 py-1.5 rounded-lg bg-emerald-600 hover:bg-emerald-500 text-xs font-semibold text-white transition flex items-center gap-1.5 shadow-lg shadow-emerald-950/40">
-          📥 Export WAV
-        </button>
-        <button id="btn-copy-rust" class="px-3 py-1.5 rounded-lg bg-indigo-600 hover:bg-indigo-500 text-xs font-semibold text-white transition flex items-center gap-1.5">
-          📋 Copy Rust Code
-        </button>
-        <a href="https://github.com/bhubbard/sfxr-rs" target="_blank" class="px-3 py-1.5 rounded-lg bg-slate-800 hover:bg-slate-700 text-xs font-semibold text-slate-200 border border-slate-700 transition flex items-center gap-1.5">
-          <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
-          GitHub
-        </a>
-      </div>
-    </div>
-  </header>
+    </section>
 
   <main class="max-w-7xl mx-auto px-4 py-6 space-y-6">
     <!-- Presets bar -->
